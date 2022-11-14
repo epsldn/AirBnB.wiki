@@ -9,3 +9,5 @@ A visual look at how the database is connected.
 ## [Features](https://github.com/epsldn/AirBnB/wiki/Features)
 Features that will be coming soon...
 
+## [Redux Store State](https://github.com/epsldn/AirBnB/wiki/Redux-Store-State)
+A high level view of the Redux Store State
