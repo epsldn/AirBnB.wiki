@@ -1,4 +1,4 @@
-Welcome to the AirBnCF wiki!
+Welcome to the AirBnCF wiki! Feel free to take a peek behind the curtain 👀.
 
 ## [API Documentation](https://github.com/epsldn/AirBnB/wiki/API-Documentation)
 API Routes to perform CRUD operations on the database.
