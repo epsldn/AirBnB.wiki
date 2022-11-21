@@ -1,4 +1,5 @@
-```store: {
+```
+store: {
     session: {
         user: {
             [userObject]
@@ -12,4 +13,5 @@
             [spotById Object]
         }
     }
-}```
+}
+```
